@@ -1,0 +1,36 @@
+Book2Braille | Public Beta 0.1.0
+This is an independent adaptation. No endorsement by the upstream authors is implied.
+
+Horizon Braille (SimpleTex Braille)
+Copyright 2026 SimpleTex contributors
+Repository: https://github.com/Surd-AI-Research/horizon-braille
+Revision: 687c45d21e48b20c8b9cb83bd033d6f67e0b42a8
+Upstream Apache-2.0 license and notices are retained in compiler/core/gb/
+as LICENSE, NOTICE and THIRD-PARTY-NOTICES.md. They cover applicable parts
+of compiler/core/horizon/ and derivative files under compiler/core/gb/.
+The original NOTICE has not been replaced by this summary.
+
+Local changes relative to the upstream CommonJS build:
+- horizon/language/chinese.js uses the bundled pinyin-pro module.
+- horizon/parser/math.js exposes additional explicitly described symbols.
+- horizon/rules/text.js normalizes a fullwidth hyphen in prose.
+- gb/convert.signs.cjs and gb/math.signs.cjs adapt conversion and math
+  rendering for local imports, semantic roles, fraction scope, grouping,
+  script boundaries, matrix blocks, punctuation and review labels.
+- gb/policy2.cjs and gb/symbols.cjs supply local checks and symbol policy.
+
+KaTeX 0.19.4, MIT. Copyright (c) 2013-2020 Khan Academy and other contributors.
+https://github.com/KaTeX/KaTeX | compiler/vendor/LICENSE-katex
+pinyin-pro 3.29.4, MIT. Copyright (c) 2022-present zh-lx.
+https://github.com/zh-lx/pinyin-pro | compiler/vendor/LICENSE-pinyin-pro
+Unicode data and the reading inventory are described in the upstream
+THIRD-PARTY-NOTICES.md, including the Unicode License V3.
+
+Book2Braille original application code is licensed under the Apache License,
+Version 2.0. See LICENSE. The code has been packaged as Python bytecode
+and minified JavaScript. The file names above describe source origins.
+Third-party software retains its own notices and licenses.
+The distribution includes FP32 ONNX exports of MacBERT and Chinese ELECTRA
+classifiers and auxiliary vocabularies. No separate license for the model
+weights is granted by this application code notice.
+No examination papers, textbook chapters or standard scans are included.
